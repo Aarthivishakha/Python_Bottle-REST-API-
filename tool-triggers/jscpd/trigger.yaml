@@ -1,0 +1,7 @@
+name: jscpd
+language: python
+language_version: "2.7"
+analysis_runtime: "Node.js + Python >=3.10"
+target_files: ["app/**/*.py", "tests/**/*.py"]
+trigger:
+  command: "npx jscpd@4.2.5 app tests --format python"
