@@ -1,0 +1,7 @@
+name: radon-lizard
+language: python
+language_version: "3.5"
+analysis_runtime: "Python >=3.10"
+target_files: ["app/**/*.py"]
+trigger:
+  command: "radon cc app -s -a && lizard app"
