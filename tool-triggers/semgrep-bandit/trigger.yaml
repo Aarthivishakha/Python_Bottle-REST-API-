@@ -1,0 +1,7 @@
+name: semgrep-bandit
+language: python
+language_version: "2.6"
+analysis_runtime: "Python >=3.10"
+target_files: ["app/**/*.py"]
+trigger:
+  command: "semgrep scan --config auto app && bandit -r app"
